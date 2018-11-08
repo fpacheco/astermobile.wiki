@@ -34,3 +34,7 @@ sudo dhclient $WFACE
 ```
 Para ver si estoy conectado vuelvo a usar:
 > wicd-curses  
+
+## Para hacerlo _**on every boot**_
+Uso: 
+> wicd-curses
