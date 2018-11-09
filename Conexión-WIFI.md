@@ -5,10 +5,11 @@ Uso:
 De allí saco el nombre de la red y pregunto la contraseña.
 
 ## Para conectarme
-Armo archivo /etc/wpa_supplicant.conf:
+Armo archivo /etc/wpa_supplicant/wpa_supplicant.conf:
 
 ```bash
-ctrl_interface=/var/run/wpa_supplicant
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
 network={
         ssid="ingesur"
         psk="LaContraseñaASCII-NO_EN_HEXADECIMAL!!!!"
@@ -36,5 +37,11 @@ Para ver si estoy conectado vuelvo a usar:
 > wicd-curses  
 
 ## Para hacerlo _**on every boot**_
-Uso: 
-> wicd-curses
+Creo archivo /etc/network/interfaces.d/wlan0 con el siguiente contenido:
+
+```bash
+auto wlan0
+allow-hotplug wlan0
+iface wlan0 inet dhcp
+ wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+```
