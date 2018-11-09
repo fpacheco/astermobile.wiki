@@ -1,1 +1,1 @@
-Welcome to the astermobile wiki!
+[DNS dinámica con Webfaction](DNS dinámica con Webfaction)
