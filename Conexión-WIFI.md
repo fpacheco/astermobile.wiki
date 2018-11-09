@@ -25,7 +25,7 @@ network={
 # Conectar a una wifi
 # EL nombre de la red y contraseña ASCII en archivo SCONFIG
 WFACE="wlan0"
-SCONFIG="/etc/wpa_supplicant.conf"
+SCONFIG="/etc/wpa_supplicant/wpa_supplicant.conf"
 DRIVER="wext"
 
 sudo ifconfig $WFACE down
