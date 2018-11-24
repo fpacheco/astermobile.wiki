@@ -7,6 +7,11 @@ En iax.conf o mejor dicho en iax_registrations.conf o en iax_registrations_custo
 register => MY_USERNAME:MY_PASSWORD@pbx.igs.co.ao
 ```
 
+Para recargar:
+``` bash 
+asterisk -r -x "core reload"
+```
+
 Para ver registrados:
 ``` bash 
 asterisk -r -x "iax2 show registry"
