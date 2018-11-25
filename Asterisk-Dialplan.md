@@ -9,7 +9,18 @@
 [general]
 register => MY_USERNAME:MY_PASSWORD@pbx.igs.co.ao
 ```
-# Trunks
+# Los teléfonos
+## Los internos
+* IGS UY: 101, 102, 103, etc.
+* IGS AO: 101, 102, 103, etc.
+
+## Los números
+* UY: Caract=598, 099XXXXXX, 4XXXXXXX, 2XXXXXXX
+* AO: Caract=244, ???
+
+# Los trunks
+Uno en cada servidor asterisk.
+ 
 Crear un IAX trunk con: 
 
 PEER Details:
@@ -35,7 +46,10 @@ secret=123456789
 type=user
 context=from-internal
 ```
-Marcar Intracompany. El context=from-internal me da la posibilidad de llamar directo. 
+El **_context=from-internal_** me da la posibilidad de llamar directo. 
+
+# Los Routes
+
 
 # Utiles
 Para recargar:
