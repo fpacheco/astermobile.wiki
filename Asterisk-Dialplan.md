@@ -31,9 +31,8 @@ auth=md5
 ```
 User details:
 ```
-secret=1234InGeSuR1234
+secret=123456789
 type=user
-;context=from-igs-UY-trunk
 context=from-internal
 ```
 
