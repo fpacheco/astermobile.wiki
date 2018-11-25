@@ -49,7 +49,8 @@ context=from-internal
 El **_context=from-internal_** me da la posibilidad de llamar directo. 
 
 # Los Routes
-
+* IGS UY: Disca 0244|. (lo que quiera) y llama a internos (IGS AO) o fonos en Angola;   
+* IGS AO: Disca 0598|. (lo que quiera) y llama a internos (IGS UY) o fonos en Uruguay.   
 
 # Utiles
 Para recargar:
