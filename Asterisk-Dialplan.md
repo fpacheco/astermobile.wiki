@@ -57,7 +57,7 @@ Para recargar:
 ``` bash 
 asterisk -r -x "core reload"
 ```
-Para ver registrados:
+Para ver registrados (en nuestro caso no hay registers):
 ``` bash 
 asterisk -r -x "iax2 show registry"
 ```
