@@ -35,6 +35,7 @@ secret=123456789
 type=user
 context=from-internal
 ```
+Marcar Intracompany. El context=from-internal me da la posibilidad de llamar directo. 
 
 # Utiles
 Para recargar:
